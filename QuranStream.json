@@ -121,7 +121,7 @@
     },
      {
       "name": "Kuwait Quran Maher Al Muaiqly",
-      "url": "https://serverkw.quran-uni.com:8014/;"
+      "url": "http://serverkw.quran-uni.com:8014/;"
     },
     {
       "name": "Kuwait Quran Tafsir Al-Saadi",
@@ -137,7 +137,7 @@
     },
     {
       "name": "World Philippines",
-      "url": "https://serverkw.quran-uni.com:8114/stream?type=http&nocache=34"
+      "url": "http://serverkw.quran-uni.com:8114/stream?type=http&nocache=34"
     },
     {
       "name": "World SaudiArabia",
